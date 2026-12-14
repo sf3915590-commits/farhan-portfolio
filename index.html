@@ -562,7 +562,7 @@ if(reduced || (location.hash.length > 1 && document.getElementById(location.hash
   const replay = document.querySelector('#webRevealReplay');
   const cards = Array.from(gallery.querySelectorAll('[data-web-project]'));
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
-  let observer, revealTimer, endTimer, started = false, ready = false;
+  let observer, revealTimer, endTimer, frame, started = false, ready = false;
   const uncover = (animate = false) => {
     const held = gallery.hasAttribute('data-web-hold');
     gallery.removeAttribute('data-web-hold');
@@ -584,8 +584,27 @@ if(reduced || (location.hash.length > 1 && document.getElementById(location.hash
     replay.hidden = !ready || !started || motion.matches;
     if (refocus && !replay.hidden) replay.focus({preventScroll:true});
   };
+  const stopWatching = () => {
+    observer?.disconnect();
+    removeEventListener('scroll', scheduleVisibility);
+    removeEventListener('resize', scheduleVisibility);
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0;
+  };
+  function scheduleVisibility() {
+    if (frame || started) return;
+    frame = requestAnimationFrame(() => {
+      frame = 0;
+      if (started || !ready || motion.matches || document.hidden) return;
+      const intro = document.querySelector('#intro');
+      if (intro && !intro.classList.contains('is-out')) return;
+      const box = cards[0].getBoundingClientRect();
+      const visible = Math.min(innerHeight, box.bottom) - Math.max(0, box.top);
+      if (box.height > 0 && visible >= Math.max(48, .22 * Math.min(box.height, innerHeight))) run();
+    });
+  }
   const run = () => {
-    started = true; observer?.disconnect();
+    started = true; stopWatching();
     if (!ready || motion.matches || document.hidden) { finish(); return; }
     finish();
     gallery.setAttribute('data-web-hold', '');
@@ -605,11 +624,11 @@ if(reduced || (location.hash.length > 1 && document.getElementById(location.hash
   gallery.addEventListener('focusin', event => { if (event.target.closest('.project-card')) finish(); });
   document.querySelector('.filters')?.addEventListener('click', event => {
     if (!event.target.closest('.filter')) return;
-    if (!started) { started = true; observer?.disconnect(); }
+    if (!started) { started = true; stopWatching(); }
     finish();
   });
   motion.addEventListener?.('change', () => {
-    if (motion.matches) { observer?.disconnect(); started = true; }
+    if (motion.matches) { stopWatching(); started = true; }
     finish();
   });
   window.addEventListener('pagehide', finish);
@@ -619,23 +638,24 @@ if(reduced || (location.hash.length > 1 && document.getElementById(location.hash
   asset.decode().then(() => {
     if (document.querySelector('#projectWebReveal') !== stage) return;
     ready = true;
-    if (started || motion.matches || !('IntersectionObserver' in window)) { finish(); return; }
-    observer = new IntersectionObserver(entries => {
-      if (!started && entries.some(entry => entry.isIntersecting)) {
-        // Observe the stable first card, not the overlay or the whole tall mobile grid.
-        if (entries.some(entry => entry.isIntersecting && entry.boundingClientRect.top > -24)) run();
-        else { started = true; observer.disconnect(); finish(); }
-      }
-    }, {threshold:.35});
+    if (started || motion.matches) { finish(); return; }
+    if ('IntersectionObserver' in window) observer = new IntersectionObserver(entries => {
+      // A fast flick can land partway into the first card on a short phone.
+      // Intersection, not the exact top edge, decides whether it is visible.
+      if (!started && entries.some(entry => entry.isIntersecting && entry.intersectionRatio >= .22)) run();
+    }, {threshold:.22});
+    addEventListener('scroll', scheduleVisibility, {passive:true});
+    addEventListener('resize', scheduleVisibility, {passive:true});
+    scheduleVisibility();
     const intro = document.querySelector('#intro');
     if (intro && !intro.classList.contains('is-out')) {
       const waitForIntro = new MutationObserver(() => {
         if (!intro.classList.contains('is-out')) return;
         waitForIntro.disconnect();
-        if (!started && !motion.matches) observer.observe(cards[0]);
+        if (!started && !motion.matches) { observer?.observe(cards[0]); scheduleVisibility(); }
       });
       waitForIntro.observe(intro, {attributes:true,attributeFilter:['class']});
-    } else observer.observe(cards[0]);
+    } else observer?.observe(cards[0]);
   }).catch(() => {}); // No asset: preserve the original gallery unchanged.
 })();
 </script>
