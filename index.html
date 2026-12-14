@@ -282,7 +282,7 @@ header{position:absolute;top:0;left:0;right:0;z-index:30;height:74px;padding:0 4
 @media(max-width:700px){header{padding:0 4%;height:65px}.nav-right{gap:5px}.nav-right .repeat-intro{margin-right:1px}.nav-right .nav-dot{display:none}.nav-right a.nav-social{font-size:8px;letter-spacing:.0em;gap:4px;padding:8px 6px}.logo{font-size:17px}.contact-choices{gap:12px}.contact-choices .contact-cta{width:100%;justify-content:space-between}.instagram-finale{padding:50px 5% 38px;min-height:660px}.ig-kicker{margin-top:70px;font-size:8px}.ig-desc{font-size:11px}.ig-finale-top{font-size:8px}.qr-stage{width:clamp(215px,68vw,330px)}.qr-label{font-size:7px}.ig-profile{margin:36px 0 52px}}
 @media(max-width:360px){.nav-right .nav-social{font-size:7px;padding:7px 4px}.nav-right .repeat-intro{display:none}}
 @media(prefers-reduced-motion:reduce){.qr-stage{opacity:1;transform:none;filter:none}.instagram-finale .qr-light{animation:none!important}.qr-link{transition:none}}
-.art-web.art-iqra{background:radial-gradient(ellipse at 48% 50%,#294263 0%,#142138 51%,#080d18 100%);isolation:isolate}.art-iqra .coaching-art{display:block;width:min(76%,350px);height:auto;max-height:77%;filter:drop-shadow(0 16px 17px #050910a8)}.project-info .coaching-card-caption{color:#e0dbe3;font:700 clamp(12px,1.1vw,16px)/1.3 "Inter",sans-serif;letter-spacing:.01em}
+.project-info .coaching-card-caption{color:#e0dbe3;font:700 clamp(12px,1.1vw,16px)/1.3 "Inter",sans-serif;letter-spacing:.01em}
 </style>
 <style>
 /* Selected Work: one self-contained, optional motion scene. */
@@ -326,6 +326,25 @@ header{position:absolute;top:0;left:0;right:0;z-index:30;height:74px;padding:0 4
  .web-reveal__control{min-height:44px}
 }
 @media(prefers-reduced-motion:reduce){#projectWebReveal,#webRevealReplay{display:none!important}#gallery[data-web-hold] .project-card{opacity:1!important;pointer-events:auto}}
+
+/* Local, silent adaptations of each project's live opening; the anchors remain the controls. */
+.project-cinema{position:absolute;inset:0;isolation:isolate;overflow:hidden;background:#120e13;display:block!important;pointer-events:none}
+.project-cinema--iqra{background:#080d10}
+.project-cinema img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.project-cinema__still{z-index:0}
+.project-cinema__motion{z-index:2;opacity:0;transition:opacity .25s ease}
+.project-cinema[data-cinema-playing] .project-cinema__motion{opacity:1}
+.project-cinema::after{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(0deg,rgba(8,7,11,.92),rgba(8,7,11,.28) 34%,transparent 61%);pointer-events:none}
+.project-cinema__credit{position:absolute;z-index:4;bottom:8%;left:6%;right:6%;color:#f2dfbd;text-align:center;text-shadow:0 1px 10px #100a0ddd;line-height:1.04}
+.project-cinema__credit b{display:block;font:400 clamp(17px,2.3vw,35px)/1.08 Georgia,"Times New Roman",serif;letter-spacing:.05em;text-transform:uppercase}
+.project-cinema__credit small{display:block;margin-top:6px;font:500 clamp(7px,.75vw,11px)/1.1 "DM Mono",monospace;letter-spacing:.21em;color:#e0b6a0;text-transform:uppercase}
+.project-cinema--iqra .project-cinema__credit b{color:#f3ede2;letter-spacing:.09em}
+.project-cinema--iqra .project-cinema__credit small{color:#c4cfe5}
+.project-cinema[data-cinema-playing] .project-cinema__credit{animation:work-credit-arrive .85s cubic-bezier(.21,.72,.26,1) .7s both}
+@keyframes work-credit-arrive{from{opacity:.03;transform:translateY(9px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+@media(max-width:700px){.project-cinema__credit b{font-size:clamp(18px,5.5vw,32px)}.project-cinema__credit small{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.project-cinema .project-cinema__motion{display:none}.project-cinema .project-cinema__credit{animation:none!important}}
+
 </style>
 <noscript><style>body.locked{overflow:auto!important}#intro,#replay{display:none!important}.reveal{opacity:1!important;transform:none!important;filter:none!important}</style></noscript>
 </head>
@@ -364,8 +383,8 @@ header{position:absolute;top:0;left:0;right:0;z-index:30;height:74px;padding:0 4
 </div>
 
 <button class="project-card reveal jarvis-launch" id="launchJarvis" data-web-project type="button" data-category="ai" aria-pressed="false" aria-label="Play JARVIS voice greeting"><div class="project-cover"><div class="art-ai"><div class="orbital"></div><div class="ai-type">JARVIS</div><div class="ai-meta">VOICE / AI / DESKTOP SYSTEM</div></div><span class="project-label" id="jarvisCardLabel">01 / HEAR THE ORIGINAL VOICE</span><span class="jarvis-inline-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="noise"></span></div><div class="project-info"><span class="project-no">01</span><div><div class="project-name">JARVIS / AI Assistant</div><div class="project-type">Python · LLMs · Voice · Desktop Automation</div></div><span class="project-go" id="jarvisStateIcon">▶</span></div><span class="jarvis-inline-note mono" id="jarvisAudioNote" role="status" aria-live="polite">CLICK TO LISTEN · ORIGINAL CARTESIA VOICE</span></button>
-<a class="project-card reveal" data-web-project data-category="web" href="https://makeover-by-sana.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Makeover by Sana website"><div class="project-cover"><div class="art-web"><div class="pink-circle"></div><div class="beauty-type">MAKEOVER</div><div class="web-mini">WEB EXPERIENCE / LIVE ↗</div></div><span class="project-label">Live / View project</span><span class="project-hover">↗</span><span class="noise"></span></div><div class="project-info"><span class="project-no">02</span><div><div class="project-name">Makeover By Sana</div><div class="project-type">Web Experience · Motion · Deployment</div></div><span class="project-go">↗</span></div></a>
-<a class="project-card reveal" data-web-project data-category="web" href="https://iqra-coaching-centre.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open coaching website"><div class="project-cover"><div class="art-web art-iqra" aria-hidden="true"><svg class="coaching-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 240" aria-hidden="true" focusable="false"><defs><linearGradient id="coachingPage" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff7e4"/><stop offset="1" stop-color="#ddc59d"/></linearGradient><linearGradient id="coachingPen"><stop stop-color="#fef1c7"/><stop offset=".5" stop-color="#c78c51"/><stop offset="1" stop-color="#e6b06e"/></linearGradient></defs><g transform="rotate(-8 163 117)"><rect x="63" y="36" width="210" height="171" rx="15" fill="#0e1728" stroke="#9a744c" stroke-width="2"/><rect x="72" y="29" width="191" height="169" rx="11" fill="url(#coachingPage)" stroke="#e6c998" stroke-width="2"/><path d="M99 38v152" stroke="#b45a63" stroke-opacity=".55"/><path d="M112 61h125m-125 23h125m-125 23h125m-125 23h125m-125 23h125m-125 23h89" stroke="#6b7e99" stroke-opacity=".52" stroke-width="2" stroke-linecap="round"/><g fill="none" stroke="#ad815d" stroke-width="4" stroke-linecap="round"><path d="M70 55h13m-13 30h13m-13 30h13m-13 30h13m-13 30h13"/></g></g><g transform="rotate(22 309 122)"><rect x="299" y="42" width="20" height="131" rx="9" fill="#243449" stroke="#d4a468" stroke-width="2"/><rect x="299" y="129" width="20" height="40" rx="5" fill="url(#coachingPen)"/><path d="m300 169 9 24 9-24z" fill="#c79561"/><path d="m307 188 2 6 2-6z" fill="#fff2cd"/><path d="M314 50h7v32" fill="none" stroke="#deb47d" stroke-width="3" stroke-linecap="round"/><path d="M305 90v30" stroke="#52607a" stroke-width="2" stroke-linecap="round"/></g></svg></div><span class="project-label">Live / View project</span><span class="project-hover" aria-hidden="true">↗</span><span class="noise"></span></div><div class="project-info"><span class="project-no">03</span><div><div class="project-name coaching-card-caption">Coaching website</div></div><span class="project-go" aria-hidden="true">↗</span></div></a>
+<a class="project-card reveal" data-web-project data-category="web" href="https://makeover-by-sana.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Makeover by Sana website"><div class="project-cover"><div class="project-cinema project-cinema--sana" aria-hidden="true" data-motion-src="assets/sana-brush-opening.webp" data-duration="3.78"><img class="project-cinema__still" src="assets/sana-brush-poster.webp" loading="lazy" decoding="async" alt=""><div class="project-cinema__credit"><b>Makeover by Sana</b><small>Artistry in every stroke</small></div></div><span class="project-label">Live / View project</span><span class="project-hover">↗</span><span class="noise"></span></div><div class="project-info"><span class="project-no">02</span><div><div class="project-name">Makeover By Sana</div><div class="project-type">Web Experience · Motion · Deployment</div></div><span class="project-go">↗</span></div></a>
+<a class="project-card reveal" data-web-project data-category="web" href="https://iqra-coaching-centre.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open coaching website"><div class="project-cover"><div class="project-cinema project-cinema--iqra" aria-hidden="true" data-motion-src="assets/iqra-glass-opening.webp" data-duration="4.12"><img class="project-cinema__still" src="assets/iqra-glass-poster.webp" loading="lazy" decoding="async" alt=""><div class="project-cinema__credit"><b>Iqra Coaching</b><small>Coaching centre</small></div></div><span class="project-label">Live / View project</span><span class="project-hover" aria-hidden="true">↗</span><span class="noise"></span></div><div class="project-info"><span class="project-no">03</span><div><div class="project-name coaching-card-caption">Coaching website</div></div><span class="project-go" aria-hidden="true">↗</span></div></a>
 <a class="project-card reveal" data-category="automation" href="#about" data-navigate aria-label="Automation experiments details"><div class="project-cover"><div class="art-auto"><div class="terminal"><em>farhan@workspace:~$</em><br>python run_agent.py<br><b>✓ Brain connected</b><br><b>✓ API initialized</b><br><em>→</em> Executing workflows<br><b>✓ Automation ready</b><br>_</div></div><span class="project-label">Ongoing / Lab</span><span class="project-hover">↗</span><span class="noise"></span></div><div class="project-info"><span class="project-no">04</span><div><div class="project-name">Automation Lab</div><div class="project-type">Python · Browser Control · Integrations</div></div><span class="project-go">↗</span></div></a>
 </div><div class="work-footer mono"><span>SELECTED WORK © 2026</span><span>[ 04 / CASES ]</span><span>DRAG YOUR CURIOSITY ↗</span></div></section>
 <div class="scroll-ticker" aria-hidden="true"><div class="ticker-inner"><span>CURIOUS BY DEFAULT <em>✳</em> BUILT WITH CODE <em>✳</em> ALWAYS EXPERIMENTING <em>✳</em> HUMAN IDEAS, MACHINE SPEED <em>✳</em></span><span>CURIOUS BY DEFAULT <em>✳</em> BUILT WITH CODE <em>✳</em> ALWAYS EXPERIMENTING <em>✳</em> HUMAN IDEAS, MACHINE SPEED <em>✳</em></span></div></div>
@@ -575,10 +594,11 @@ if(reduced || (location.hash.length > 1 && document.getElementById(location.hash
         {duration:340,delay:Math.min(index * 65,130),easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'});
     });
   };
-  const finish = () => {
+  const finish = (settle = true) => {
     clearTimeout(revealTimer); clearTimeout(endTimer);
     uncover();
     stage.removeAttribute('data-playing');
+    if (settle !== false && started) gallery.setAttribute('data-web-settled','');
     const refocus = document.activeElement === skip;
     skip.hidden = true;
     replay.hidden = !ready || !started || motion.matches;
@@ -606,7 +626,7 @@ if(reduced || (location.hash.length > 1 && document.getElementById(location.hash
   const run = () => {
     started = true; stopWatching();
     if (!ready || motion.matches || document.hidden) { finish(); return; }
-    finish();
+    finish(false);
     gallery.setAttribute('data-web-hold', '');
     replay.hidden = true; skip.hidden = false;
     void gallery.offsetWidth; // Reset CSS keyframes for an intentional replay.
@@ -621,7 +641,7 @@ if(reduced || (location.hash.length > 1 && document.getElementById(location.hash
     run();
     if (!skip.hidden) skip.focus({preventScroll:true});
   });
-  gallery.addEventListener('focusin', event => { if (event.target.closest('.project-card')) finish(); });
+  gallery.addEventListener('focusin', event => { if (event.target.closest('.project-card')) { started=true; stopWatching(); finish(); } });
   document.querySelector('.filters')?.addEventListener('click', event => {
     if (!event.target.closest('.filter')) return;
     if (!started) { started = true; stopWatching(); }
@@ -656,7 +676,67 @@ if(reduced || (location.hash.length > 1 && document.getElementById(location.hash
       });
       waitForIntro.observe(intro, {attributes:true,attributeFilter:['class']});
     } else observer?.observe(cards[0]);
-  }).catch(() => {}); // No asset: preserve the original gallery unchanged.
+  }).catch(() => { gallery.setAttribute('data-web-settled',''); }); // Missing web art must not block project covers.
 })();
 </script>
+
+<script>
+(() => {
+  const arts = [...document.querySelectorAll('.project-cinema')];
+  const opener = document.querySelector('#projectWebReveal');
+  const grid = document.querySelector('#gallery');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  if (!arts.length || !('IntersectionObserver' in window)) return;
+  const visible = new Set();
+  const seen = new WeakSet();
+  const timers = new Map();
+  const waitingForWeb = () => opener && !grid?.hasAttribute('data-web-settled');
+  const clear = (art) => {
+    clearTimeout(timers.get(art));
+    timers.delete(art);
+    art.removeAttribute('data-cinema-playing');
+    art.querySelector('.project-cinema__motion')?.remove();
+  };
+  function tryPlay(art) {
+    if (waitingForWeb() || reduced.matches || document.hidden || !visible.has(art) || seen.has(art)
+      || opener?.hasAttribute('data-playing') || grid?.hasAttribute('data-web-hold')
+      || art.closest('[hidden]') || timers.has(art)) return;
+    const clip = new Image();
+    clip.className = 'project-cinema__motion';
+    clip.alt = '';
+    clip.decoding = 'async';
+    clip.addEventListener('load', () => {
+      if (!clip.isConnected) return;
+      if (reduced.matches || document.hidden || !visible.has(art) || opener?.hasAttribute('data-playing')
+        || art.closest('[hidden]')) { clear(art); return; }
+      clearTimeout(timers.get(art));
+      art.setAttribute('data-cinema-playing', '');
+      timers.set(art, setTimeout(() => { seen.add(art); clear(art); }, Number(art.dataset.duration) * 1000));
+    }, {once:true});
+    clip.addEventListener('error', () => { if (clip.isConnected) { seen.add(art); clear(art); } }, {once:true});
+    art.append(clip);
+    timers.set(art, setTimeout(() => clear(art), 4000));
+    clip.src = art.dataset.motionSrc;
+  }
+  const refresh = () => {
+    if (opener?.hasAttribute('data-playing') || reduced.matches || document.hidden) {
+      for (const art of arts) if (timers.has(art)) clear(art);
+    } else for (const art of arts) tryPlay(art);
+  };
+  const io = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) visible.add(entry.target);
+      else { visible.delete(entry.target); if (timers.has(entry.target)) clear(entry.target); }
+    }
+    refresh();
+  }, {threshold:.5});
+  for (const art of arts) io.observe(art);
+  const observer = new MutationObserver(refresh);
+  if (opener) observer.observe(opener,{attributes:true,attributeFilter:['data-playing']});
+  if (grid) observer.observe(grid,{attributes:true,attributeFilter:['data-web-hold','data-web-settled']});
+  reduced.addEventListener?.('change',refresh);
+  document.addEventListener('visibilitychange',refresh);
+})();
+</script>
+
 </body></html>
