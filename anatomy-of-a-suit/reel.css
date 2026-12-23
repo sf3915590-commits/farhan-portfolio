@@ -1,0 +1,35 @@
+.scroll-story{height:665svh}
+.stage{background:#030714;--beam:1;--opening:1;--progress:0}
+.art{width:min(76svh,63vw,790px);top:50%}
+.model{background:none!important;mix-blend-mode:screen;mask-image:radial-gradient(ellipse 69% 68%,#000 53%,transparent 94%)}
+.model i{position:absolute;inset:0;background-repeat:no-repeat;background-size:200% 200%;background-image:url(assets/suit-early.webp);background-position:var(--frame,0 0);display:block}
+.model .detached{will-change:transform}.model .left-piece{clip-path:polygon(0 0,35% 0,36% 25%,42% 100%,0 100%);transform:translateX(calc(var(--split,0) * -1px)) rotate(calc(var(--split,0) * -.065deg));transform-origin:27% 48%}
+.model .right-piece{clip-path:polygon(65% 0,100% 0,100% 100%,58% 100%,64% 25%);transform:translateX(calc(var(--split,0) * 1px)) rotate(calc(var(--split,0) * .065deg));transform-origin:73% 48%}
+.chapter-1 .bodypiece,.chapter-2 .bodypiece,.chapter-3 .bodypiece{clip-path:polygon(35% 0,65% 0,64% 25%,58% 100%,42% 100%,36% 25%)}
+.chapter-0{--frame:0 0}.chapter-1{--frame:100% 0}.chapter-2{--frame:0 100%}.chapter-3{--frame:100% 100%}.chapter-4{--frame:0 0}.chapter-5{--frame:100% 0}.chapter-6{--frame:0 100%}
+:is(.chapter-4,.chapter-5,.chapter-6) i{background-image:url(assets/suit-late.webp)}
+.chapter-0 i{filter:saturate(1.1) brightness(1.16)}
+.chapter-5 i{filter:saturate(.82) brightness(.92)}
+.chapter-6{mask-image:radial-gradient(ellipse 73% 71%,#000 55%,transparent 99%)}
+.opening{inset:49% var(--g) auto;transform:translateY(-54%)}
+.opening h1{font-size:clamp(49px,7.9vw,120px);line-height:.89;letter-spacing:-.061em}
+.opening .eyebrow{font-size:9px;margin-bottom:17px}
+.side{top:50%;width:min(23vw,330px);padding:0;border-top:0}
+.side h2{font-size:clamp(34px,4.25vw,75px);line-height:.97;letter-spacing:-.058em}
+.side .eyebrow{color:#6f8dbb;font-size:9px}
+.side>p:not(.eyebrow){font-size:clamp(11px,1.0vw,15px);color:#acbcdb}
+.atmosphere,.atmosphere>div{position:absolute;inset:0;pointer-events:none}
+.atmosphere{z-index:0}
+.atmosphere .spotlight{inset:0 6% 0;opacity:var(--beam);background:radial-gradient(ellipse 15% 46% at 50% 11%,#719ed65f 0%,#31568c51 28%,#1430533d 65%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 5%,#000 22%,transparent 77%)}
+.atmosphere .haze{inset:auto 15% 16%;height:32%;opacity:.66;background:radial-gradient(ellipse 58% 68%,#1939679e,#0c1b3650 57%,transparent 74%);filter:blur(18px);transform:scaleX(calc(1 + var(--opening)*.35))}
+.atmosphere .floor-field{inset:auto 15% 13%;height:17%;opacity:calc(.6 + var(--opening)*.23);background:radial-gradient(ellipse at 50% 50%,#b0ceff60 0%,#4779c06f 12%,#1e4e8863 28%,transparent 69%),repeating-radial-gradient(ellipse at 50% 51%,#081329 0 7%,#6399ff6e 8%,#01051300 9% 12%);mask-image:radial-gradient(ellipse,#000 8%,transparent 69%);transform:rotateX(61deg) scaleY(1.34)}
+.atmosphere .scan{inset:auto 18% 13.7%;height:1px;opacity:calc(.17 + var(--opening)*.47);background:linear-gradient(90deg,transparent,#8fbbff,#d0e3fc,#8fbbff,transparent);box-shadow:0 0 12px 3px #3770c377}
+.footline{border-top:0}
+.footline::before,.footline::after{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:#799ad24f}.footline::after{transform:scaleX(var(--progress));transform-origin:left;background:#9bbef4;box-shadow:0 0 13px #6299ed}
+.chapters button{height:18px}.chapters i{border:0;border-radius:2px;width:2px;height:6px;background:#5c7bad}.chapters button[aria-current] i{height:12px;scale:1}
+@media(max-width:740px){
+ .art{width:min(107vw,63svh);top:42%}.opening{inset:46% var(--g) auto}
+ .opening h1{font-size:clamp(51px,13vw,82px)}.side{width:auto;top:auto;bottom:8.8%;left:var(--g);right:var(--g);padding:10px 0 0;border-top:1px solid #7796cb38}
+ .side.right{text-align:right!important}.side h2{font-size:clamp(34px,9.1vw,57px);line-height:1.04}.side>p:not(.eyebrow){font-size:12px;line-height:1.4}.side h2 br{display:none}.side .eyebrow{font-size:8px}
+ .atmosphere .haze{inset:auto 8% 28%}.atmosphere .floor-field{inset:auto 0 26%;height:13%}.atmosphere .scan{inset:auto 16% 30%}
+}

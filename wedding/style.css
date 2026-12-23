@@ -1,0 +1,201 @@
+:root{--gold:#f5d69d;--ivory:#fff9e9;--dark:#1d1c1c;--ease:cubic-bezier(.22,.61,.36,1);color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#18232e;color:var(--ivory);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e7b968;outline-offset:4px}a{color:inherit;text-decoration:none}.header{position:fixed;top:0;left:0;right:0;height:75px;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:14px clamp(22px,5vw,70px);color:white;text-shadow:0 1px 8px #0009;background:linear-gradient(#1c17165e,transparent)}.monogram{font-size:1.85rem;letter-spacing:-.12em;white-space:nowrap}.monogram span{font-size:1rem;margin:0 .17em;font-style:italic}.header-center{font-family:Arial,sans-serif;letter-spacing:.25em;font-size:.73rem}.header button{border:0;background:none;color:inherit;font-family:Arial,sans-serif;font-size:.875rem}.menu-icon{margin-left:5px}.header #menuButton:hover{color:#f4d69b}nav#chapterMenu{position:fixed;z-index:10;right:0;top:0;bottom:0;width:min(440px,100vw);background:#221b18f7;border-left:1px solid #b88e4f55;padding:55px 34px 30px;overflow:auto;box-shadow:-20px 0 100px #0004}nav[hidden]{display:none}nav p{font:12px Arial,sans-serif;letter-spacing:.23em;color:var(--gold)}nav ol{list-style:none;padding:0;margin:28px 0}nav li{border-bottom:1px solid #f3dbb12c}nav li button{width:100%;border:0;text-align:left;background:none;color:var(--ivory);padding:16px 0;font-size:1.3rem}nav li button:hover{color:var(--gold)}#closeMenu{position:absolute;right:24px;top:14px;border:0;background:none;color:var(--ivory);font-size:2.4rem}.sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;pointer-events:none;z-index:0}.frames{position:absolute;inset:0;perspective:1200px;background:#18232c}.frame{position:absolute;inset:0;background-image:var(--image);background-position:center;background-size:cover;opacity:0;transform:scale(1.06);will-change:opacity, transform;transition:opacity .65s var(--ease),transform 1.3s var(--ease)}.frame:first-child{opacity:1}.frame.active{opacity:1}.frame.gate{overflow:hidden;background-image:url('assets/gallery.webp')}.door{position:absolute;top:0;bottom:0;width:50%;background-image:url('assets/gate.webp');background-size:200% 100%;filter:brightness(.85);transition:transform .45s var(--ease);backface-visibility:hidden}.door-left{left:0;background-position:left center;transform-origin:left center;transform:perspective(900px) rotateY(var(--left-door,0deg))}.door-right{right:0;background-position:right center;transform-origin:right center;transform:perspective(900px) rotateY(var(--right-door,0deg))}.gate-dimmer{position:absolute;inset:0;background:#3a250d25}.water{position:absolute;inset:63% 0 0;background:repeating-linear-gradient(175deg,transparent 0 21px,#f7efe410 23px 24px,transparent 26px 35px);mix-blend-mode:screen;mask-image:linear-gradient(transparent,#0009);animation:ripple 7s linear infinite}@keyframes ripple{to{transform:translateY(35px)}}.vignette{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 0 35%,#130d0b67 100%),linear-gradient(0deg,#1c1111a8 0,transparent 26%,transparent 65%,#17141425 100%)}.grain{position:absolute;inset:0;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.87' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath d='M0 0h200v200H0z' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E")}.chapters{position:relative;z-index:1;margin-top:-100vh;margin-top:-100svh}.chapter{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:110px 30px 102px;position:relative}.copy{text-align:center;width:min(800px,100%);padding:24px 20px;text-shadow:0 2px 22px #23160fc0;opacity:.32;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}.chapter.in-view .copy{opacity:1;transform:none}.overline{margin:0 0 14px;font:600 clamp(.65rem,1.2vw,.82rem) Arial,sans-serif;text-transform:uppercase;letter-spacing:.22em;color:var(--gold)}h1,h2{margin:0;font-size:clamp(3.6rem,8.2vw,8.8rem);font-weight:400;letter-spacing:-.055em;line-height:.96}h1 span{font-style:italic;font-size:.6em;color:#e9cd98;display:inline-block;margin:0 .05em}.sub{margin:24px 0 28px;font-size:clamp(1rem,1.6vw,1.28rem);line-height:1.5;color:#fff7e5;text-shadow:0 1px 12px #120d08}.primary{padding:15px 28px;border:1px solid #ffe1a5b0;border-radius:2px;background:#20180c6e;color:#fff5dc;text-transform:none;backdrop-filter:blur(10px);font-family:Arial,sans-serif;font-size:.86rem;letter-spacing:.05em;transition:background .3s,color .3s;min-height:48px}.primary:hover{background:#f6dca8;color:#302213}.scrollhint{font:10px Arial,sans-serif;letter-spacing:.25em;margin-top:36px;color:#fff3cd}.scrollhint span{display:block;font-size:1.3rem;margin-top:10px;animation:float 2s ease-in-out infinite}@keyframes float{50%{transform:translateY(5px)}}.chapter-opening{align-items:end;padding-bottom:16vh}.chapter-opening .copy{padding:15px;background:radial-gradient(ellipse,#1b172450,transparent 70%)}.chapter-gate{align-items:center}.chapter-gate .copy{background:radial-gradient(ellipse,#26170e85,transparent 72%)}.chapter-mehndi{align-items:start;padding-top:16vh}.event-detail{font:600 12px Arial,sans-serif;letter-spacing:.15em;color:#f9dfac}.chapter-side{place-items:center start;padding-left:8vw}.chapter-side .copy{text-align:left;width:min(470px,100%);background:radial-gradient(ellipse at left,#22191091,transparent 80%)}.chapter-side h2{font-size:clamp(3.2rem,6vw,6.5rem)}.chapter-date{align-items:start;padding-top:16vh}.bigdate{font-size:clamp(3rem,8.5vw,8.4rem);color:#ffdd92}.chapter-feast{align-items:start;padding-top:18vh}.chapter-court{align-items:center}.chapter-court .copy{color:#fff5ea}.chapter-rsvp{place-items:center start;padding-left:8vw}.rsvp-card{width:min(390px,100%);color:#493627;background:#fff4dfeb;padding:28px 32px;box-shadow:0 15px 60px #251c1e45;border:1px solid #c7a16f;outline:1px solid #ead7b3;outline-offset:5px}.rsvp-card h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.075em;line-height:1.1;margin:12px 0 20px}.rsvp-card .overline{color:#8d5d31}.rsvp-card label{display:block;font:600 .82rem Arial,sans-serif;margin:12px 0 5px}.rsvp-card input,.rsvp-card select{color:#332313;background:#fff9ea;border:1px solid #cbaa82;padding:12px;width:100%;min-height:45px;outline:none;font:1rem Arial,sans-serif;border-radius:0}.rsvp-card input::placeholder{color:#877765}.form-button{display:block;width:100%;margin-top:20px;background:#823c37;color:#fff6e9;min-height:46px;border:0;font:600 .9rem Arial,sans-serif;letter-spacing:.04em}.form-button:hover{background:#562e2c}.rsvp-card small{display:block;font:12px/1.4 Arial,sans-serif;color:#6d5b4c;margin-top:12px}#rsvpStatus{font:600 .875rem/1.4 Arial,sans-serif;color:#852e2e;margin:8px 0}.chapter-finale .copy{background:radial-gradient(ellipse,#2917179e,transparent 74%)}.countdown{display:flex;justify-content:center;gap:clamp(12px,4vw,40px);margin:28px 0 15px}.countdown>div{display:grid;gap:9px;min-width:54px}.countdown b{font:400 clamp(2rem,5vw,3.7rem) Georgia,serif;color:#ffe5b4}.countdown span,.concept{font:10px Arial,sans-serif;letter-spacing:.17em;color:#fff1dc}.concept{margin-top:30px}.petals{position:absolute;inset:0;overflow:hidden}.petals i{position:absolute;top:-50px;left:var(--x);width:var(--w);height:var(--h);border-radius:80% 30% 70% 20%;background:linear-gradient(145deg,#f0ae86,#9e2635);opacity:.8;animation:fall var(--dur) var(--delay) infinite linear}@keyframes fall{from{transform:translate(-80px,-20vh) rotate(0deg)}to{transform:translate(150px,125vh) rotate(700deg)}}.footer{position:fixed;left:0;right:0;bottom:0;z-index:4;display:flex;align-items:center;gap:12px;padding:14px clamp(18px,4vw,56px) calc(14px + env(safe-area-inset-bottom));color:#fff5e0;background:linear-gradient(transparent,#1a14159e);font:11px Arial,sans-serif;letter-spacing:.14em;text-shadow:0 1px 6px #0009}.footer #chapterCounter{white-space:nowrap}.footer #chapterLabel{flex:0 0 auto;max-width:140px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.progress{height:1px;flex:1;background:#ffffff54;margin:0 12px}.progress>div{width:0;height:2px;background:#f9dca5;transition:width .2s}.footer button{border:1px solid #f5deb557;color:#fff3db;width:42px;height:42px;border-radius:50%;font-size:1.7rem;line-height:1;background:#2c201b56}.footer button:disabled{opacity:.35;cursor:default}.noscript{position:fixed;bottom:0;z-index:10;background:#241808;padding:10px}.chapter:target{scroll-margin:0}
+@media(max-width:600px){.header{height:60px;padding:10px 18px}.header-center{display:none}.chapter{padding:84px 14px 92px}.chapter-opening{padding-bottom:15vh}.frame{background-position:50% center}.frame.gate .door{background-size:200% 100%}.copy{padding:16px 8px}.chapter-side,.chapter-rsvp{place-items:center;padding-left:18px}.chapter-side .copy{text-align:center;background:radial-gradient(ellipse,#211609a0,transparent 75%)}.chapter-side h2{font-size:3.4rem}.chapter-mehndi,.chapter-date,.chapter-feast{padding-top:15vh;align-items:start}.chapter-mehndi .copy,.chapter-date .copy,.chapter-feast .copy{background:radial-gradient(ellipse,#21190e88,transparent 74%)}.chapter-opening h1{font-size:clamp(3.1rem,11.5vw,4.6rem)}.rsvp-card{padding:26px 22px;width:min(330px,100%)}.footer{gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));letter-spacing:.06em}.footer #chapterLabel{font-size:.62rem;max-width:80px}.footer button{width:36px;height:36px}.progress{margin:0 5px}.chapter-finale h2{font-size:clamp(3.3rem,11vw,5rem)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.copy{opacity:1;transform:none}.frame{transform:none!important}.door{transform:none!important}}
+/* v2: the interactive sequence visible in the original film. */
+[hidden]{display:none!important}
+.chapter-opening{align-items:center;padding-bottom:102px}
+.chapter-opening .copy{background:radial-gradient(ellipse,#0e101b8a,transparent 74%)}
+.chapter-opening h1{color:#ffe6a8;text-shadow:0 2px 4px #89612c,0 1px 24px #1f100e8c;font-style:italic}
+.chapter-approach{align-items:end;padding-bottom:15vh}
+.chapter-approach .copy{background:radial-gradient(ellipse,#2117108f,transparent 77%)}
+.chapter-approach h2{font-size:clamp(3rem,6vw,6.3rem)}
+.mehndi-closeup{position:absolute;inset:0;background:url('assets/mehndi.webp') center/cover no-repeat;opacity:var(--mehndi-opacity,0);transform:scale(var(--mehndi-zoom,1.2));transition:opacity .5s,transform .85s}
+.mehndi-button{margin-top:20px}
+.gallery{background-position:var(--gallery-x,center) center}
+.ritual-copy{width:min(950px,100%);background:radial-gradient(ellipse,#211610a1,transparent 76%);position:relative}
+.ritual-copy h2{font-size:clamp(2.8rem,5.7vw,6rem)}
+.date-reveal .bigdate{display:block;text-shadow:0 3px 10px #664009,0 0 26px #fba04b;color:#ffe29b;line-height:1.1}
+.date-reveal p{font-size:1.1rem;line-height:1.3}
+.diya-row{display:flex;gap:clamp(5px,2.5vw,28px);align-items:flex-end;justify-content:center;margin:34px 0 4px}
+.diya{border:1px solid #ffde9d73;background:#291d1782;border-radius:8px;position:relative;display:grid;justify-items:center;align-content:end;padding:0 3px 7px;min-height:94px;flex:0 1 105px;color:#ffecc3;overflow:visible;text-shadow:0 1px 6px #2b120e;box-shadow:0 10px 35px #3920104d;transition:background .3s}
+.diya .bowl{width:78%;max-width:70px;height:24px;background:linear-gradient(180deg,#e4ab6d 0,#5d2a12 28%,#9f5d22 70%,#c88d4c 100%);border-radius:10% 10% 50% 50%;box-shadow:inset 0 3px #b26e30,0 4px 8px #0005}
+.diya .flame{width:15px;height:34px;background:linear-gradient(#ffebb6,#f5ac41 44%,#f04a21);border-radius:90% 18% 65% 32%;transform:rotate(-7deg);opacity:0;box-shadow:0 0 25px 8px #ffac428c;transition:opacity .25s;animation:flicker 1s infinite alternate ease-in-out}
+.diya[aria-pressed=true] .flame{opacity:1}.diya[aria-pressed=true]{background:#9c5d264d;border-color:#ffe6a4}.diya small{font:11px Arial,sans-serif;margin-top:5px}
+@keyframes flicker{to{transform:rotate(8deg) scale(.92,1.1)}}
+#lampCount{font:13px Arial,sans-serif;letter-spacing:.1em;margin:10px 0 15px}
+.chapter-celebrations{padding:80px 5vw 100px;place-items:center}.celebration-panel{width:min(1200px,100%);text-align:center}.celebration-panel .copy{width:100%;padding:10px;margin-bottom:4px}.celebration-panel h2{font-size:clamp(3rem,5.5vw,5.8rem)}.celebration-panel .sub{margin:10px 0 16px}
+.curtains{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:stretch;perspective:1000px}.curtain-card{position:relative;border-radius:48% 48% 7px 7px / 25% 25% 7px 7px;overflow:hidden;background:#fff2d4;min-height:235px;color:#4f2a22;box-shadow:0 8px 30px #2113138a;text-align:center;border:3px solid #c29964}
+.curtain-card .inside{min-height:235px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:16px 12px;background:linear-gradient(#fff5dddb,#f7e0bdd9)}.inside .event-icon{font-size:2rem}.inside h3{font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.05;margin:10px 0}.inside time{font:600 .8rem Arial,sans-serif;color:#8f4f2a}.inside p{font-size:.87rem;line-height:1.3;margin:9px 0}
+.curtain-cover{position:absolute;inset:0;background:none;border:0;color:white;overflow:hidden;display:grid;place-items:end center;padding:18px;font:600 .8rem Arial,sans-serif;text-shadow:0 1px 7px #000;isolation:isolate}
+.curtain-cover::before,.curtain-cover::after{content:"";position:absolute;top:0;bottom:0;width:50.5%;background:repeating-linear-gradient(90deg,#0003 0,#fff4 13%,transparent 25%,#0004 35%,var(--curtain) 44%),linear-gradient(90deg,var(--curtain),var(--curtain));transition:transform .8s cubic-bezier(.17,.84,.32,1);z-index:-1;box-shadow:0 2px 20px #0006}
+.curtain-cover::before{left:0;transform-origin:left}.curtain-cover::after{right:0;transform-origin:right}.curtain-card.revealed .curtain-cover::before{transform:translateX(-99%) skewY(-12deg)}.curtain-card.revealed .curtain-cover::after{transform:translateX(99%) skewY(12deg)}.curtain-card.revealed .curtain-cover{pointer-events:none;opacity:0;transition:opacity .9s}.curtain-hint{color:#fff8e7;font:13px Arial,sans-serif;text-shadow:0 1px 8px #000;margin:16px 0}
+.chapter-venue{place-items:center end;padding-right:8vw}.venue-card{width:min(390px,100%);background:#f9ecd7ed;border:1px solid #be965c;outline:1px solid #f1d9ac;outline-offset:4px;padding:27px;color:#503b2d;box-shadow:0 15px 70px #6c4d33b0}.venue-card h2{font-size:3rem;line-height:1.08}.venue-card .overline{color:#875a29}.venue-card p{line-height:1.45}.venue-card button{min-height:44px;padding:10px 15px;background:#833e37;color:white;border:0;margin:5px 3px 5px 0}.food-options{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}.food-options button{font:600 13px Arial,sans-serif;border:1px solid #e9ca9b;background:#532f24bb;padding:13px 18px;color:#fff5e4;min-height:44px}.food-options button.selected{background:#f0d4a9;color:#593113}.chapter-feast .copy{background:radial-gradient(ellipse,#33201484,transparent 80%)}#dishText{min-height:42px;font-size:1.05rem;line-height:1.4}
+@media(max-width:600px){.curtains{display:flex;overflow:auto;scroll-snap-type:x mandatory;padding:8px 3px 14px;max-width:100%;gap:12px}.curtain-card{min-width:58%;scroll-snap-align:center}.celebration-panel{min-width:0;max-width:100%}.chapter-celebrations{padding:74px 16px 85px;place-items:center}.celebration-panel h2{font-size:3.2rem}.curtain-card .inside{min-height:225px}.chapter-venue{place-items:end center;padding:84px 22px 105px}.venue-card{padding:23px;width:min(340px,100%)}.venue-card h2{font-size:2.35rem}.chapter-date{padding-top:15vh}.ritual-copy h2{font-size:2.9rem}.diya-row{margin-top:24px;gap:6px}.diya{min-height:83px;flex:1 1 52px;min-width:0}.diya .flame{height:28px;width:12px}.date-reveal .bigdate{font-size:2.9rem}.date-reveal p{font-size:1rem}.chapter-opening{padding-bottom:100px}.chapter-opening h1{font-size:clamp(3.1rem,11.5vw,4.6rem)}}
+/* Place lamps and event cards like scene objects, rather than generic UI tiles. */
+.diya{background:transparent!important;box-shadow:none;border-color:transparent!important;border-radius:0;filter:drop-shadow(0 4px 5px #1b130e77)}
+.diya[aria-pressed=true]{background:transparent!important}.diya .bowl{height:24px;position:relative}.diya .bowl::after{content:"";display:block;position:absolute;top:19px;left:27%;width:46%;height:23px;background:linear-gradient(90deg,#8f5a27,#ffdc9b,#9e6c37);clip-path:polygon(15% 0,85% 0,66% 54%,100% 92%,100% 100%,0 100%,0 92%,34% 54%)}
+.diya small{margin-top:25px}.diya:hover .bowl{filter:brightness(1.3)}
+@media(min-width:601px){.frame[data-frame="6"]{background-size:100% 100%}.chapter-celebrations{padding:0;display:block}.celebration-panel{position:relative;width:100%;max-width:none;height:100svh}.celebration-panel .copy{position:absolute;left:50%;top:15%;transform:translateX(-50%);width:95%;margin:0;padding:0;background:radial-gradient(ellipse,#2116103d,transparent 76%)}.chapter.in-view .celebration-panel .copy{transform:translateX(-50%)}.celebration-panel .curtains{position:absolute;top:53%;left:8%;width:84%;height:29%;gap:2.7%;grid-template-columns:repeat(5,minmax(0,1fr));}.curtain-card{min-height:0;border-width:2px;border-radius:48% 48% 2px 2px / 25% 25% 2px 2px}.curtain-card .inside{min-height:100%;height:100%;padding:10px 7px}.inside .event-icon{font-size:clamp(1.25rem,2vw,2rem)}.inside p{font-size:clamp(.7rem,1.08vw,.89rem)}.curtain-hint{position:absolute;top:84%;left:0;right:0;margin:8px}.curtain-cover{padding:8px;font-size:.75rem}}
+
+/* True real-time palace geometry. The illustrations remain only as a no-WebGL fallback. */
+#palace3d{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;pointer-events:none}
+html[data-palace="3d"] #palace3d{opacity:1}html[data-palace="3d"] .frames{visibility:hidden}
+html[data-palace="3d"] .grain{opacity:.025}
+html[data-palace="3d"] .vignette{background:radial-gradient(ellipse at 50% 38%,transparent 30%,#20130c55 100%),linear-gradient(0deg,#161210b0,transparent 34%,transparent 78%,#16121025)}
+html[data-palace="3d"] .chapter{align-items:end;min-height:125svh;padding-bottom:12svh}
+html[data-palace="3d"] .chapter:last-child{min-height:100svh}
+html[data-palace="3d"] .chapter:not(.chapter-opening) .copy{width:min(800px,100%);padding:12px 24px;background:radial-gradient(ellipse,#130e0b9c,transparent 73%);text-align:center}
+html[data-palace="3d"] .chapter h2{font-size:clamp(2rem,5.1vw,5rem);letter-spacing:-.04em;text-shadow:1px 2px 20px #000}
+html[data-palace="3d"] .chapter .sub{margin:12px 0 14px}
+html[data-palace="3d"] .chapter .overline{margin-bottom:9px}
+html[data-palace="3d"] .chapter-side{place-items:end center;padding-left:30px}
+html[data-palace="3d"] .chapter-date,.chapter-celebrations{align-items:end}
+html[data-palace="3d"] .chapter-venue{place-items:end start}
+html[data-palace="3d"] .chapter-rsvp{place-items:end start}
+html[data-palace="3d"] .rsvp-card h2,.venue-card h2{font-size:clamp(2rem,3.4vw,3.3rem)}
+html[data-palace="3d"] .chapter-opening{padding-bottom:14svh}
+html[data-palace="3d"] .chapter-finale .copy{background:radial-gradient(ellipse,#20161299,transparent 76%)}
+@media(max-width:600px){html[data-palace="3d"] .chapter{padding:76px 14px 103px;min-height:112svh}html[data-palace="3d"] .chapter .copy{padding:10px 12px}html[data-palace="3d"] .chapter .sub{font-size:1rem;margin:9px 0 13px}html[data-palace="3d"] .chapter-side{padding-left:14px}html[data-palace="3d"] .chapter-date .copy{padding:12px 4px}html[data-palace="3d"] .chapter-rsvp{place-items:end center}html[data-palace="3d"] .chapter-venue{place-items:end center}}
+html[data-palace="3d"] .chapter{min-height:100vh;min-height:100svh;padding-bottom:92px}
+html[data-palace="3d"] .chapter-opening{padding-bottom:105px}
+html[data-palace="3d"] .chapter-opening .scrollhint{margin-top:16px;margin-bottom:0}
+html[data-palace="3d"] .chapter-opening .copy{padding-bottom:0}
+@media(max-width:600px){html[data-palace="3d"] .chapter{min-height:100svh;padding-bottom:88px}html[data-palace="3d"] .chapter-opening{padding-bottom:97px}}
+#petals{display:none;position:absolute;inset:0;z-index:2;pointer-events:none}
+html[data-palace-chapter="11"] #petals{display:block}
+@media(prefers-reduced-motion:reduce){html[data-palace-chapter="11"] #petals{display:none}}
+
+/* Royal Passage V5 additions: mobile-first story and private guestbook. */
+.story-controls{display:flex;gap:.65rem;justify-content:center;flex-wrap:wrap;margin:1rem auto 0}
+.story-pick,.flip-event{border:1px solid #d9ac66;background:#291b16d9;color:#f6e3c1;border-radius:999px;padding:.5rem .83rem;font:500 .9rem/1.2 Georgia,serif}
+.story-pick[aria-pressed=true]{background:#d6b478;color:#271612}
+.flip-event{background:#6e3b30;color:#fff4d7;border:0;margin-top:.8rem}
+.curtain-card .inside{perspective:500px;transition:background .6s,color .5s;overflow:hidden}
+.curtain-card.flipped .inside{background:linear-gradient(155deg,#403127,#7b4a37);color:#fff1cb}
+.curtain-card.flipped .inside time{color:#e9c79e}
+.curtain-card.flipped .event-icon{transform:rotateY(360deg);transition:transform .65s}
+.chapter-blessings{place-items:end start}.blessing-card{width:min(450px,100%);max-height:calc(100svh - 155px);overflow:auto;overscroll-behavior:contain}
+.blessing-card textarea{display:block;width:100%;padding:10px 12px;background:#fffcf4;border:1px solid #cdb180;border-radius:6px;color:#3e2e20;resize:vertical;font:inherit}
+.blessing-wall{max-height:112px;overflow:auto;scrollbar-color:#b79868 transparent;margin:8px 0}
+.blessing-wall article{border-bottom:1px solid #c5a77480;padding:.45rem 0;color:#3c2f21;text-align:left;overflow-wrap:anywhere}
+.blessing-wall p{font-size:.88rem;margin:.25rem 0}
+.rsvp-card .primary{display:block;margin:.8rem auto 0;padding:.65rem 1rem;background:#6b3a27;border-color:#9b7145;color:#fff2d1}
+#fireworks{position:absolute;inset:0;display:none;overflow:hidden;pointer-events:none;z-index:3}
+html[data-palace-chapter="12"] #fireworks{display:block}
+html[data-palace-chapter="12"] #petals{display:block}
+html[data-palace-chapter="11"] #petals{display:none}
+.burst{position:absolute;left:var(--bx);top:var(--by);height:0;width:0}
+.burst i{position:absolute;display:block;width:2px;height:5px;border-radius:99px;background:var(--gold);box-shadow:0 0 7px var(--gold);transform:rotate(var(--r));animation:royalFirework 4.6s var(--bd) infinite both;transform-origin:center center}
+@keyframes royalFirework{0%,18%{opacity:0;transform:rotate(var(--r)) translateY(0) scale(.2)}28%{opacity:1;transform:rotate(var(--r)) translateY(calc(-.25*var(--distance))) scale(1.1)}65%{opacity:0;transform:rotate(var(--r)) translateY(calc(-1*var(--distance))) scale(.45)}100%{opacity:0}}
+@media(max-width:600px){.chapter-blessings{place-items:end center}.blessing-card{max-height:calc(100svh - 155px)}.blessing-wall{max-height:76px}.story-pick{font-size:.84rem;padding:.43rem .57rem}.story-controls{gap:.35rem}.rsvp-card .primary{padding:.55rem .8rem}}
+@media(prefers-reduced-motion:reduce){html[data-palace-chapter="12"] #fireworks,html[data-palace-chapter="12"] #petals{display:none}}
+.curtain-card.flipped .inside h3,.curtain-card.flipped .inside p,.curtain-card.flipped .event-icon{color:#fff0c9!important}
+@media(max-width:600px){html[data-palace="3d"] .chapter-venue{display:grid!important;place-items:end center!important;padding-bottom:94px!important}.chapter-venue .venue-card{position:relative!important;top:auto!important;bottom:auto!important;transform:none!important;max-width:100%;padding:14px 17px!important;width:100%;align-self:end;margin:0!important}.venue-card h2{font-size:2rem!important;line-height:1;margin:6px 0 8px!important}.venue-card p:not(.overline){font-size:.89rem;line-height:1.4;margin:6px 0 8px!important}.venue-card button{font-size:.88rem;margin:6px 4px 2px 0!important;padding:9px 13px!important}.venue-card #venueInfo{display:inline-block;margin-left:8px!important}.venue-card .primary{display:inline-block!important}}
+@media(max-width:600px){html[data-palace="3d"] .chapter-venue.in-view .venue-card{position:fixed!important;z-index:5;bottom:92px!important;top:auto!important;left:14px!important;right:14px!important;width:auto!important;max-width:calc(100% - 28px);margin:0 auto!important;transform:none!important}}
+.henna-replay{border:1px solid #c8a267;background:#35201ce0;color:#ffeac8;border-radius:99px;font:inherit;font-size:.88rem;padding:8px 16px;margin:3px}
+#hennaStatus{font-size:.87rem;color:#fff0d5;text-shadow:0 1px 6px #170f0d;margin:9px auto}
+html[data-palace="3d"] .chapter-mehndi.ritual-close .copy{background:linear-gradient(0deg,#261710c7,transparent);padding:0 20px 8px;max-width:95%;width:500px;text-align:center}
+html[data-palace="3d"] .chapter-mehndi.ritual-close h2{font-size:clamp(1.8rem,3vw,3rem);margin:0 0 3px}
+html[data-palace="3d"] .chapter-mehndi.ritual-close .overline,html[data-palace="3d"] .chapter-mehndi.ritual-close .sub,html[data-palace="3d"] .chapter-mehndi.ritual-close .event-detail{display:none}
+@media(max-width:600px){html[data-palace="3d"] .chapter-mehndi.ritual-close.in-view .copy{position:fixed!important;bottom:83px!important;left:10px!important;right:10px!important;width:auto!important;z-index:5;transform:none!important;margin:0 auto!important;padding:6px 8px!important}.chapter-mehndi.ritual-close .primary{padding:8px 12px;font-size:.87rem}}
+html[data-palace="3d"] .chapter-mehndi.ritual-close.in-view .copy{position:fixed!important;left:50%!important;bottom:73px!important;top:auto!important;width:min(510px,96vw)!important;transform:translateX(-50%)!important;z-index:5;margin:0!important;padding:5px 10px!important;background:#23130d72!important;border-radius:14px}
+html[data-palace="3d"] .chapter-mehndi.ritual-close.in-view .copy h2{font-size:1.6rem!important;margin:3px!important}
+html[data-palace="3d"] .chapter-mehndi.ritual-close .primary{margin:3px!important;padding:7px 13px}
+html[data-palace="3d"] .chapter-mehndi.ritual-close #hennaStatus{display:inline-block;margin:4px 6px}
+@media(max-width:600px){html[data-palace="3d"] .chapter-mehndi.ritual-close.in-view .copy{bottom:82px!important;left:50%!important;right:auto!important;transform:translateX(-50%)!important;width:calc(100% - 22px)!important}.chapter-mehndi.ritual-close.in-view .copy h2{font-size:1.3rem!important}}
+
+.created-credit{font:500 .94rem/1.5 Arial,sans-serif;color:#ffe4ad;margin:15px 0 4px}
+.created-credit strong{font-weight:700;letter-spacing:.03em}
+.chapter-finale .concept{margin-top:8px;line-height:1.65}
+.chapter-finale .concept a{text-decoration:underline;text-underline-offset:3px}
+#traceSurface[hidden]{display:none}
+#traceSurface{position:absolute;inset:0;z-index:2;touch-action:none;cursor:crosshair;display:grid;align-items:start;justify-items:center;padding-top:90px;pointer-events:auto}
+#traceSurface span{font:600 .8rem/1.3 Arial,sans-serif;background:#2b1d13b8;padding:9px 14px;border-radius:30px;color:#ffe9bc;max-width:90%;text-align:center}
+.chapter-mehndi .copy{z-index:3;position:relative}
+.venue-angle-label{display:block;font:600 .78rem/1.4 Arial,sans-serif;margin-top:4px}
+#venueAngle{width:100%;accent-color:#884d32;display:block;cursor:ew-resize;margin:7px 0;touch-action:pan-y}
+#toranStatus{font:500 .85rem/1.4 Arial,sans-serif;color:#ffe6b3;margin:10px 0 0}
+@media(max-width:600px){#traceSurface{padding-top:70px}.venue-angle-label{font-size:.72rem}.created-credit{font-size:.88rem}.chapter-finale .countdown{margin:13px 0 10px}}
+
+.chapter-opening .opening-credit{font-size:clamp(3.1rem,8.6vw,8.4rem);line-height:1.06}.chapter-opening .opening-credit span{font-size:.47em;letter-spacing:0;margin:0 .18em}@media(max-width:600px){.chapter-opening .opening-credit{font-size:clamp(2.8rem,10.6vw,4.2rem);line-height:1.04}}
+
+#worldActions{position:fixed;inset:0;pointer-events:none;z-index:4}
+.world-target{position:absolute;background:transparent;border:0;appearance:none;pointer-events:auto;touch-action:manipulation;cursor:pointer;padding:0;border-radius:14px}
+.world-target[hidden]{display:none}.world-target[data-action-type="drag"]{touch-action:none;cursor:grab}.world-target[data-action-type="drag"]:active{cursor:grabbing}
+.world-target:focus-visible{outline:2px dashed #ffd79a;outline-offset:2px;background:#ffcd6310}
+#sceneHint{position:fixed;right:20px;top:91px;z-index:6;max-width:180px;pointer-events:none;font:600 .8rem/1.3 Arial,sans-serif;color:#f9e9c7;background:#18180f9c;padding:7px 10px;border-radius:6px;text-shadow:none}
+#sceneHint[hidden]{display:none}
+html[data-palace="3d"] .chapter-approach .copy,html[data-palace="3d"] .chapter-gate .copy,html[data-palace="3d"] .chapter-courtyard .copy{background:none!important;opacity:1!important;transform:none!important;padding:0!important;pointer-events:none}
+html[data-palace="3d"] .chapter-approach .copy .overline,html[data-palace="3d"] .chapter-approach .copy h2,html[data-palace="3d"] .chapter-approach .copy .sub,html[data-palace="3d"] .chapter-gate .copy .overline,html[data-palace="3d"] .chapter-gate .copy h2,html[data-palace="3d"] .chapter-gate .copy .sub,html[data-palace="3d"] .chapter-gate #toranStatus,html[data-palace="3d"] .chapter-courtyard .copy .overline,html[data-palace="3d"] .chapter-courtyard .copy h2,html[data-palace="3d"] .chapter-courtyard .copy .sub{display:none}
+html[data-palace="3d"] .scene-step{position:absolute;width:1px;height:1px;min-height:0;overflow:hidden;clip-path:inset(50%);padding:0;border:0}
+html[data-palace="3d"] .scene-step:focus-visible{position:fixed;right:18px;top:126px;width:auto;height:auto;min-height:42px;clip-path:none;background:#2c231de0;border:1px solid #dbb172;padding:8px 14px;pointer-events:auto;z-index:8}
+html[data-palace="3d"] body:not([data-direct-gate="true"]) #entrance.in-view #openToran{position:fixed;right:18px;top:126px;width:auto;height:auto;min-height:34px;clip-path:none;background:#2c231de0;border:1px solid #dbb172;padding:7px 11px;pointer-events:auto;z-index:5}
+html[data-palace="3d"] body[data-direct-lamps="true"] #date .diya-row{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+html[data-palace="3d"] #date .ritual-copy h2{font-size:clamp(1.55rem,3vw,2.7rem)}
+html[data-palace="3d"] .chapter-mehndi:not(.ritual-close) .copy .sub,html[data-palace="3d"] .chapter-mehndi:not(.ritual-close) .copy .overline,html[data-palace="3d"] .chapter-mehndi:not(.ritual-close) .copy .event-detail{display:none}
+html[data-palace="3d"] .chapter-mehndi:not(.ritual-close) .copy h2{font-size:1.65rem}
+html[data-palace="3d"] .chapter-mehndi:not(.ritual-close) #showMehndi{font-size:.8rem;min-height:32px;padding:5px 10px}
+html[data-palace="3d"] .chapter-mehndi.ritual-close #traceSurface{z-index:5}
+html[data-palace="3d"] .chapter-mehndi.ritual-close .copy{z-index:6}
+html[data-palace="3d"] .chapter-opening .scrollhint{font-size:.75rem;letter-spacing:.08em;margin-top:12px}
+html[data-palace="3d"] .chapter-opening .copy .sub{font-size:1rem}
+html[data-palace="3d"] .chapter-venue .venue-card{max-width:330px;padding:14px 18px;background:#f9ecd7e6}
+html[data-palace="3d"] .chapter-venue .venue-card h2{font-size:1.8rem}
+html[data-palace="3d"] .chapter-venue .venue-card p:not(.overline):not(#venueInfo){display:none}
+html[data-palace="3d"] .chapter-venue .venue-card .primary{display:none!important}
+html[data-palace="3d"] .chapter-venue .venue-card .overline{margin:1px 0 3px;font-size:.68rem}
+html[data-palace="3d"] .chapter-venue .venue-card #venueAngle{margin:3px 0}
+html[data-palace="3d"] .chapter-venue .venue-card button{min-height:34px;padding:4px 10px}
+@media(max-width:600px){#sceneHint{max-width:140px;right:9px;top:66px;font-size:.74rem;padding:6px 8px}.footer{font-size:10px;gap:5px}.footer #chapterLabel{display:none}.footer .progress{margin:0 5px}.footer button{width:31px;height:31px}.chapter-opening .copy .overline{font-size:.68rem}html[data-palace="3d"] .chapter-opening .copy .sub{display:none}html[data-palace="3d"] .chapter-opening .scrollhint{margin-top:10px}.chapter-venue .venue-card #venueInfo,.chapter-venue .venue-card .venue-angle-label{font-size:.72rem!important}}
+
+html[data-palace="3d"] .chapter-mehndi.ritual-close.in-view .copy{width:auto!important;max-width:calc(100vw - 24px)!important;left:auto!important;right:12px!important;bottom:68px!important;transform:none!important;background:#2019148c!important;padding:6px 8px!important;border-radius:7px!important;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:5px}
+html[data-palace="3d"] .chapter-mehndi.ritual-close .copy h2{display:none}
+html[data-palace="3d"] .chapter-mehndi.ritual-close .primary,html[data-palace="3d"] .chapter-mehndi.ritual-close .henna-replay{font:600 .76rem Arial,sans-serif;padding:5px 8px!important;min-height:27px!important;margin:0!important;border-radius:4px;background:#2b2019c0}
+html[data-palace="3d"] .chapter-mehndi.ritual-close #hennaStatus{font:500 .72rem Arial,sans-serif;order:-1;width:100%;margin:1px!important}
+html[data-palace="3d"] #traceSurface span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0}
+@media(max-width:600px){html[data-palace="3d"] .chapter-mehndi.ritual-close.in-view .copy{bottom:62px!important;right:12px!important;left:auto!important;width:auto!important;max-width:calc(100vw - 24px)!important}.world-target{border-radius:8px}}
+
+/* Celebration panels exist behind the curtains; no second floating cards. */
+html[data-palace="3d"] .chapter-celebrations{min-height:235svh!important;padding:0!important;display:block!important}
+html[data-palace="3d"] .chapter-celebrations .celebration-panel{height:0!important;position:static!important;pointer-events:none}
+html[data-palace="3d"] .chapter-celebrations .copy,html[data-palace="3d"] .chapter-celebrations .curtain-hint{display:none!important}
+html[data-palace="3d"] .chapter-celebrations #celebrationCards{position:absolute!important;width:1px!important;height:1px!important;clip-path:inset(50%);overflow:hidden!important;left:0!important;top:0!important;pointer-events:none}
+html[data-palace="3d"] .chapter-feast .copy{background:#251c15a8!important;border-radius:8px;width:min(520px,93vw)!important;padding:7px 12px!important}
+html[data-palace="3d"] .chapter-feast .copy h2{font-size:clamp(1.45rem,2.6vw,2.15rem)}
+html[data-palace="3d"] .chapter-feast .copy .overline,html[data-palace="3d"] .chapter-feast .copy .sub,html[data-palace="3d"] .chapter-feast .copy .event-detail{display:none}
+html[data-palace="3d"] .chapter-feast .food-options{gap:5px;margin:5px 0}
+html[data-palace="3d"] .chapter-feast .food-options button{min-height:32px;padding:6px 10px;font-size:.82rem}
+html[data-palace="3d"] .chapter-feast #dishText{margin:4px 0;min-height:0;font-size:.88rem;line-height:1.2}
+@media(max-width:600px){html[data-palace="3d"] .chapter-feast .copy{max-width:calc(100vw - 26px);margin-bottom:0!important}html[data-palace="3d"] .chapter-feast .food-options button{font-size:.75rem;padding:8px 7px}}
+/* Keep dish selection below the plate, not across it. */
+html[data-palace="3d"] .chapter-feast.in-view .copy{position:fixed!important;bottom:70px!important;top:auto!important;left:50%!important;right:auto!important;transform:translateX(-50%)!important;z-index:5;margin:0!important;opacity:1!important}
+html[data-palace="3d"] .chapter-feast:not(.in-view) .copy{visibility:hidden}
+html[data-palace="3d"] .chapter-blessings:not(.in-view) .blessing-card{visibility:hidden}
+@media(max-width:600px){html[data-palace="3d"] .chapter-feast.in-view .copy{bottom:60px!important;max-width:calc(100vw - 24px)!important}}
+
+html[data-palace="3d"] .chapter-mehndi:not(.ritual-close).in-view .copy{position:fixed!important;left:auto!important;right:12px!important;bottom:68px!important;top:auto!important;width:auto!important;max-width:calc(100vw - 24px)!important;transform:none!important;z-index:5;margin:0!important;background:#2019148c!important;border-radius:7px;padding:6px 8px!important}
+html[data-palace="3d"] .chapter-mehndi:not(.ritual-close).in-view .copy h2{display:none}
+html[data-palace="3d"] .chapter-mehndi:not(.in-view) .copy{visibility:hidden}
+@media(max-width:600px){html[data-palace="3d"] .chapter-mehndi:not(.ritual-close).in-view .copy{bottom:61px!important}}
+
+#sceneHint{pointer-events:auto;cursor:pointer;border:1px solid #e1b96b88;min-height:38px;max-width:215px;color:#ffedc7;background:linear-gradient(140deg,#382b1eec,#17160ee6);box-shadow:0 3px 16px #0005;text-align:left;padding:9px 12px}
+#sceneHint:active{background:#6b492a;color:#fff5d8}
+#sceneHint:focus-visible{outline:2px solid #f7cc83;outline-offset:3px}
+html[data-camera-mode="portrait"] .header{padding-top:max(10px,env(safe-area-inset-top))}
+html[data-camera-mode="portrait"] .footer{padding-bottom:calc(10px + env(safe-area-inset-bottom));gap:8px}
+html[data-camera-mode="portrait"] .footer button{width:39px;height:39px;min-width:39px}
+html[data-camera-mode="portrait"] #sceneHint{top:calc(65px + env(safe-area-inset-top));right:calc(10px + env(safe-area-inset-right));max-width:175px;min-height:44px;font-size:.81rem;line-height:1.25;text-align:center}
+html[data-camera-mode="portrait"] .chapter-celebrations{min-height:270svh!important}
+html[data-camera-mode="portrait"] .chapter-opening .opening-credit{font-size:clamp(2.7rem,10vw,4rem);line-height:1.04}
+html[data-camera-mode="portrait"] .chapter-opening .copy{max-width:95vw;padding-bottom:20px!important}
+html[data-camera-mode="portrait"] .chapter-mehndi .copy,html[data-camera-mode="portrait"] .chapter-feast .copy{max-width:calc(100vw - 22px)!important}
+html[data-camera-mode="portrait"] .chapter-feast.in-view .copy{bottom:calc(62px + env(safe-area-inset-bottom))!important}
+html[data-camera-mode="portrait"] .chapter-feast .food-options button{min-height:44px;min-width:82px}
+html[data-camera-mode="portrait"] .chapter-venue .venue-card button{min-height:40px}
+html[data-camera-mode="portrait"] .world-target{touch-action:pan-y}
+html[data-camera-mode="portrait"] .world-target[data-action-type="drag"]{touch-action:none}
+
+html,body{overflow-x:clip}
+#worldActions{overflow:hidden}
+html[data-camera-mode="portrait"] #sceneHint{padding:8px 10px;max-width:176px}

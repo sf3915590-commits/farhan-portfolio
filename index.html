@@ -332,7 +332,7 @@ header{position:absolute;top:0;left:0;right:0;z-index:30;height:74px;padding:0 4
 .project-cinema--iqra{background:#080d10}
 .suit-project{display:block;width:100%;text-align:left;color:inherit;background:transparent;padding:0;border:0;font:inherit}
 .suit-project:focus-visible{outline:2px solid #ccd2f1;outline-offset:5px}
-.suit-project[aria-disabled=true]{cursor:default}
+.wedding-portfolio-art{position:absolute;inset:0;background:#33271e}.wedding-portfolio-art img{width:100%;height:100%;display:block;object-fit:cover;object-position:center}
 .suit-project .project-cover,.suit-project .project-info{width:100%}
 .project-cinema--suit{background:radial-gradient(ellipse at center,#161926 0%,#0b0c13 62%,#08080e 100%)}
 .project-cinema.project-cinema--suit img{object-fit:contain}
@@ -416,10 +416,11 @@ header{position:absolute;top:0;left:0;right:0;z-index:30;height:74px;padding:0 4
 <button class="project-card reveal jarvis-launch" id="launchJarvis" data-web-project type="button" data-category="ai" aria-pressed="false" aria-label="Play JARVIS voice greeting"><div class="project-cover"><div class="art-ai"><div class="orbital"></div><div class="ai-type">JARVIS</div><div class="ai-meta">VOICE / AI / DESKTOP SYSTEM</div></div><span class="project-label" id="jarvisCardLabel">01 / HEAR THE ORIGINAL VOICE</span><span class="jarvis-inline-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="noise"></span></div><div class="project-info"><span class="project-no">01</span><div><div class="project-name">JARVIS / AI Assistant</div><div class="project-type">Python · LLMs · Voice · Desktop Automation</div></div><span class="project-go" id="jarvisStateIcon">▶</span></div><span class="jarvis-inline-note mono" id="jarvisAudioNote" role="status" aria-live="polite">CLICK TO LISTEN · ORIGINAL CARTESIA VOICE</span></button>
 <a class="project-card reveal" data-web-project data-category="web" href="https://makeover-by-sana.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Makeover by Sana website"><div class="project-cover"><div class="project-cinema project-cinema--sana" aria-hidden="true" data-motion-src="assets/sana-brush-opening.webp" data-duration="3.78"><img class="project-cinema__still" src="assets/sana-brush-poster.webp" loading="lazy" decoding="async" alt=""><div class="project-cinema__credit"><b>Makeover by Sana</b><small>Artistry in every stroke</small></div></div><span class="project-label">Live / View project</span><span class="project-hover">↗</span><span class="noise"></span></div><div class="project-info"><span class="project-no">02</span><div><div class="project-name">Makeover By Sana</div><div class="project-type">Web Experience · Motion · Deployment</div></div><span class="project-go">↗</span></div></a>
 <a class="project-card reveal" data-web-project data-category="web" href="https://iqra-coaching-centre.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open coaching website"><div class="project-cover"><div class="project-cinema project-cinema--iqra" aria-hidden="true" data-motion-src="assets/iqra-glass-opening.webp" data-duration="4.12"><img class="project-cinema__still" src="assets/iqra-glass-poster.webp" loading="lazy" decoding="async" alt=""><div class="project-cinema__credit"><b>Iqra Coaching</b><small>Coaching centre</small></div></div><span class="project-label">Live / View project</span><span class="project-hover" aria-hidden="true">↗</span><span class="noise"></span></div><div class="project-info"><span class="project-no">03</span><div><div class="project-name coaching-card-caption">Coaching website</div></div><span class="project-go" aria-hidden="true">↗</span></div></a>
-<button class="project-card reveal suit-project" id="suitProject" data-web-project data-category="web" aria-disabled="true" aria-label="The Anatomy of a Suit, four-model runway preview" type="button"><div class="project-cover"><div class="project-cinema project-cinema--suit" aria-hidden="true" data-motion-src="assets/suit-four-model-procession.webp" data-duration="5"><img class="project-cinema__still" src="assets/suit-four-model-poster.webp" height="294" width="504" loading="lazy" decoding="async" alt=""><div class="project-cinema__credit"><b>The Anatomy of a Suit</b><small>Four silhouettes</small></div></div><span class="project-label">Fashion / Project preview</span><span class="noise"></span></div><div class="project-info"><span class="project-no">04</span><div><div class="project-name">The Anatomy of a Suit</div><div class="project-type">Fashion Web Experience · Four-Model Finale</div></div><span class="project-go" data-suit-status>Still preview</span></div></button>
+<a class="project-card reveal suit-project" id="suitProject" data-web-project data-category="web" href="anatomy-of-a-suit/" target="_blank" rel="noopener noreferrer" aria-label="Open The Anatomy of a Suit website"><div class="project-cover"><div class="project-cinema project-cinema--suit" aria-hidden="true" data-motion-src="assets/suit-four-model-procession.webp" data-duration="5"><img class="project-cinema__still" src="assets/suit-four-model-poster.webp" height="294" width="504" loading="lazy" decoding="async" alt=""><div class="project-cinema__credit"><b>The Anatomy of a Suit</b><small>Four silhouettes</small></div></div><span class="project-label">Live / View website</span><span class="noise"></span></div><div class="project-info"><span class="project-no">04</span><div><div class="project-name">The Anatomy of a Suit</div><div class="project-type">Fashion Web Experience · Interactive Wardrobe</div></div><span class="project-go" aria-hidden="true">↗</span></div></a>
 <details class="project-card reveal sethji-project" id="sethjiProject" data-web-project data-category="app"><summary aria-label="SethJi Android prototype, project details"><span class="project-cover"><span class="sethji-art" aria-hidden="true"><img class="sethji-optical-logo" src="assets/sethji-optical-glass.png" width="1180" height="720" alt="" loading="lazy" decoding="async"><span class="sethji-ledger"><span>Inventory</span><span>Billing</span><span>Udhari</span></span></span><span class="project-label">Android / Private prototype</span><span class="noise"></span></span><span class="project-info"><span class="project-no">05</span><span><span class="project-name">SethJi</span><span class="project-type">Android · Retail &amp; Wholesale</span></span><span class="project-go"><span class="sethji-open">Details</span><span class="sethji-close">Close</span></span></span></summary><div class="sethji-notes"><p>An Android prototype for retail and wholesale businesses to manage inventory, billing and udhari.</p><p>It supports offline work on the device. Sync is still being tested. There is no public download.</p></div></details>
 <a class="project-card reveal" data-category="automation" href="#about" data-navigate aria-label="Automation experiments details"><div class="project-cover"><div class="art-auto"><div class="terminal"><em>farhan@workspace:~$</em><br>python run_agent.py<br><b>✓ Brain connected</b><br><b>✓ API initialized</b><br><em>→</em> Executing workflows<br><b>✓ Automation ready</b><br>_</div></div><span class="project-label">Ongoing / Lab</span><span class="project-hover">↗</span><span class="noise"></span></div><div class="project-info"><span class="project-no">06</span><div><div class="project-name">Automation Lab</div><div class="project-type">Python · Browser Control · Integrations</div></div><span class="project-go">↗</span></div></a>
-</div><div class="work-footer mono"><span>SELECTED WORK © 2026</span><span>[ 06 / CASES ]</span><span>DRAG YOUR CURIOSITY ↗</span></div></section>
+<a class="project-card reveal" id="weddingProject" data-web-project data-category="web" href="wedding/" target="_blank" rel="noopener noreferrer" aria-label="Open A Royal Passage wedding website"><div class="project-cover"><div class="wedding-portfolio-art"><img src="wedding/poster.webp" alt="A warmly illuminated Taj Mahal wedding palace on the lake" width="1000" height="560" loading="lazy" decoding="async"></div><span class="project-label">Live / View website</span><span class="project-hover" aria-hidden="true">↗</span><span class="noise"></span></div><div class="project-info"><span class="project-no">07</span><div><div class="project-name">A Royal Passage</div><div class="project-type">3D Wedding Experience · Interactive Journey</div></div><span class="project-go" aria-hidden="true">↗</span></div></a>
+</div><div class="work-footer mono"><span>SELECTED WORK © 2026</span><span>[ 07 / CASES ]</span><span>DRAG YOUR CURIOSITY ↗</span></div></section>
 <div class="scroll-ticker" aria-hidden="true"><div class="ticker-inner"><span>CURIOUS BY DEFAULT <em>✳</em> BUILT WITH CODE <em>✳</em> ALWAYS EXPERIMENTING <em>✳</em> HUMAN IDEAS, MACHINE SPEED <em>✳</em></span><span>CURIOUS BY DEFAULT <em>✳</em> BUILT WITH CODE <em>✳</em> ALWAYS EXPERIMENTING <em>✳</em> HUMAN IDEAS, MACHINE SPEED <em>✳</em></span></div></div>
 <section class="toolbelt" id="stack"><div class="section-label reveal"><i>02 /</i> Built with these tools</div><div class="tools-grid"><div class="toolmark reveal">PYTHON<small>LANGUAGE</small></div><div class="toolmark reveal">OLLAMA<small>LOCAL MODELS</small></div><div class="toolmark reveal">QWEN<small>LLM</small></div><div class="toolmark reveal">GROQ<small>AI APIs</small></div><div class="toolmark reveal">GITHUB<small>VERSION CONTROL</small></div><div class="toolmark reveal">VSCODE<small>WORKSPACE</small></div><div class="toolmark reveal">NETLIFY<small>DEPLOYMENT</small></div></div></section>
 <section class="recognition" id="recognition"><div class="reveal"><div class="section-label"><i>03 /</i> Work in progress</div><h2>THE WORK.<br><span class="accent">THE<br>PROGRESS.</span></h2><div class="big-number"><span>❮</span><strong>03<span class="pink">+</span></strong><span>❯</span></div><p class="number-caption">BUILDS &amp; ONGOING EXPERIMENTS</p><p class="recognition-copy">No invented awards, company logos, or degrees. Just things I've built, tested, improved, and learned from.</p><a class="microline mono" style="margin-top:35px" href="#about" data-navigate>Behind the work ↗</a></div><div class="recognition-list"><div class="recognition-row reveal"><div class="bullet">+</div><div><h3>JARVIS — Personal AI Assistant</h3><p>AI / Voice / Automation · In development</p></div><time>2026</time></div><div class="recognition-row reveal"><div class="bullet">+</div><div><h3>Makeover by Sana</h3><p>Web Experience · Live website</p></div><time>2026</time></div><div class="recognition-row reveal"><div class="bullet">+</div><div><h3>Python Automation Lab</h3><p>Agents / Integrations · Experiments</p></div><time>NOW</time></div><div class="recognition-row reveal"><div class="bullet">+</div><div><h3>Local Language Model Workflows</h3><p>Qwen / Ollama · Iterative work</p></div><time>NOW</time></div><div class="recognition-row reveal"><div class="bullet">+</div><div><h3>RAG &amp; Vector Databases</h3><p>Independent learning · Exploring</p></div><time>NEXT</time></div></div></section>
@@ -724,29 +725,11 @@ if(reduced || (location.hash.length > 1 && document.getElementById(location.hash
   const seen = new WeakSet();
   const timers = new Map();
   const waitingForWeb = () => opener && !grid?.hasAttribute('data-web-settled');
-  const suit = document.querySelector('#suitProject');
-  const suitArt = suit?.querySelector('.project-cinema');
-  const suitStatus = suit?.querySelector('[data-suit-status]');
-  let suitReplays = 0;
-  function suitPreference() {
-    if (!suit || !suitStatus) return;
-    suit.setAttribute('aria-disabled', String(reduced.matches));
-    suitStatus.textContent = reduced.matches ? 'Still preview' : 'Play clip';
-  }
-  suitPreference();
-  suit?.addEventListener('click', () => {
-    if (!suitArt || reduced.matches || timers.has(suitArt)) return;
-    suitReplays += 1;
-    seen.delete(suitArt);
-    visible.add(suitArt);
-    tryPlay(suitArt);
-  });
   const clear = (art) => {
     clearTimeout(timers.get(art));
     timers.delete(art);
     art.removeAttribute('data-cinema-playing');
     art.querySelector('.project-cinema__motion')?.remove();
-    if (art === suitArt) suitPreference();
   };
   function tryPlay(art) {
     if (waitingForWeb() || reduced.matches || document.hidden || !visible.has(art) || seen.has(art)
@@ -762,20 +745,12 @@ if(reduced || (location.hash.length > 1 && document.getElementById(location.hash
         || art.closest('[hidden]')) { clear(art); return; }
       clearTimeout(timers.get(art));
       art.setAttribute('data-cinema-playing', '');
-      if (art === suitArt && suitStatus) suitStatus.textContent = 'Playing';
       timers.set(art, setTimeout(() => { seen.add(art); clear(art); }, Number(art.dataset.duration) * 1000));
     }, {once:true});
     clip.addEventListener('error', () => { if (clip.isConnected) { seen.add(art); clear(art); } }, {once:true});
     art.append(clip);
     timers.set(art, setTimeout(() => clear(art), 4000));
-    const motionSrc = art.dataset.motionSrc;
-    if (art === suitArt && suitReplays > 0) {
-      // Give an already-played image a new timeline; cached WebP can otherwise stay on its last frame.
-      const stamp = Date.now() + '-' + suitReplays;
-      clip.src = motionSrc.startsWith('data:')
-        ? motionSrc.replace(';base64,',';replay=' + stamp + ';base64,')
-        : motionSrc + '?replay=' + stamp;
-    } else clip.src = motionSrc;
+    clip.src = art.dataset.motionSrc;
   }
   const refresh = () => {
     if (opener?.hasAttribute('data-playing') || reduced.matches || document.hidden) {
@@ -793,7 +768,7 @@ if(reduced || (location.hash.length > 1 && document.getElementById(location.hash
   const observer = new MutationObserver(refresh);
   if (opener) observer.observe(opener,{attributes:true,attributeFilter:['data-playing']});
   if (grid) observer.observe(grid,{attributes:true,attributeFilter:['data-web-hold','data-web-settled']});
-  reduced.addEventListener?.('change',() => { suitPreference(); refresh(); });
+  reduced.addEventListener?.('change',refresh);
   document.addEventListener('visibilitychange',refresh);
 })();
 </script>

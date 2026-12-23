@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#060a15"><title>Atelier No. 07 · Wardrobe</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="wardrobe.css"><link rel="stylesheet" href="dressing-room.css"><link rel="stylesheet" href="wardrobe-rail.css"><script defer src="wardrobe.js"></script></head>
+<body class="wardrobe-page">
+<a class="skip" href="#outfits">Skip to the outfits</a>
+<header class="head"><a class="brand" href="./" aria-label="Atelier home"><span></span> ATELIER NO. 07</a><nav aria-label="Collections">
+<a href="?section=men" data-collection="men">Men</a><a href="?section=women" data-collection="women">Women</a><a href="sarees.html">Sarees</a><a href="?section=boys" data-collection="boys">Boys</a><a href="?section=girls" data-collection="girls">Girls</a><a class="baby-link" href="?section=baby" data-collection="baby">Baby Section</a></nav></header>
+<main>
+<section class="wardrobe-hero" id="outfits" aria-labelledby="wardrobe-title">
+<div class="wardrobe-intro"><p class="eyebrow">ATELIER NO. 07 · THE COLLECTION</p><h1 id="wardrobe-title">The <em>Wardrobe</em></h1><p id="wardrobe-copy">From everyday dressing to the most considered occasions.</p></div>
+<div class="editorial-heading"><span>01 / The rail</span><p>Browse 15 looks across the atelier.</p></div>
+<div id="hanger-line" class="hanger-line" aria-label="All looks on the hanger rail"></div>
+<div class="editorial-heading cards-head"><span>02 / Choose a look</span><p>Swipe or select a card to bring it into focus.</p></div>
+<div class="card-track" id="looks" aria-label="Choose an outfit"></div>
+<div class="editorial-heading focus-head"><span>03 / In focus</span></div>
+<section class="editorial-focus" aria-labelledby="rail-name">
+<div class="focus-stage">
+<img id="focus-before" class="focus-side before" alt="" aria-hidden="true">
+<img id="focus-main" class="focus-main" alt="">
+<img id="focus-after" class="focus-side after" alt="" aria-hidden="true">
+<button type="button" data-rail-step="-1" aria-label="Previous outfit">←</button><button type="button" data-rail-step="1" aria-label="Next outfit">→</button>
+</div>
+<div class="focus-caption"><p class="eyebrow" id="rail-count"></p><h2 id="rail-name"></h2><p id="rail-desc"></p><button type="button" id="rail-preview">Watch the outfit reveal <span aria-hidden="true">↓</span></button></div>
+</section>
+<noscript><p>Enable JavaScript to browse outfits.</p></noscript>
+</section>
+<section class="look-timeline" id="look-preview" hidden aria-labelledby="look-title">
+<div class="look-stage dual-stage">
+<div class="look-halo" aria-hidden="true"></div>
+<div class="look-caption"><p class="eyebrow" id="look-style"></p><h2 id="look-title"></h2><p id="look-detail"></p></div>
+<div class="dress-composition">
+<section class="garment-side" aria-label="Pieces of the outfit">
+<p class="composition-label">The pieces</p>
+<div class="garment-sheet" aria-hidden="true"><div class="cloth-layer"></div><div class="cloth-layer"></div><div class="cloth-layer"></div></div>
+<p id="piece-caption" class="piece-caption"></p>
+<ol class="piece-rail" id="piece-rail" aria-label="Outfit pieces"></ol>
+</section>
+<figure class="model-side"><figcaption class="composition-label">The full look</figcaption>
+<canvas id="look-canvas" width="520" height="520" aria-label="Scroll-controlled outfit preview" role="img"></canvas></figure>
+</div>
+<a href="#outfits" class="text-back">Choose another outfit</a></div>
+</section>
+</main><footer class="base"><a href="./">Suit story</a><span>Public design demo • illustrative looks only</span><a href="#outfits">Wardrobe</a></footer>
+</body></html>
