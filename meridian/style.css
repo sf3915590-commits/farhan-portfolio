@@ -18,3 +18,6 @@
 .mode-render.plan-view .render-stage::before{background:linear-gradient(#061019cc,#0b192477),url('./assets/floorplan.webp') center/cover}
 .interior-photo{transition:transform .58s cubic-bezier(.22,.61,.36,1),opacity .4s;will-change:transform}
 @media(max-width:1000px){.render-stage{right:310px}}@media(max-width:700px){.render-stage{right:0;top:150px;bottom:calc(clamp(225px,34dvh,330px) + 70px)}body.panel-collapsed .render-stage{bottom:115px}}
+
+@media(max-width:700px){.panel-body .lead{display:none}.tower-view .stats{display:none}.plan-view .stats{grid-template-columns:repeat(4,1fr)}.plan-view .stat strong{font-size:20px}.plan-view .stat small{font-size:10px}.panel-body h2{margin-bottom:5px}.inspector .primary{margin:8px 0 3px}.tower-view .floor-grid{max-height:86px}.panel-body .room-row{padding:6px;margin-bottom:6px}.panel-body .room-row img{height:40px;width:52px}.tower-list .tower-card{min-height:48px}.scene-copy h1 br{display:none!important}}
+@media(max-width:700px){.inspector{height:clamp(260px,38dvh,360px)}.render-stage{bottom:calc(clamp(260px,38dvh,360px) + 70px)}.tower-card{padding:6px;gap:4px}.tower-card .nr{font-size:20px;width:21px}.tower-card .chev{display:none}.tower-card small{font-size:10px;white-space:nowrap}.tower-list .tower-card{min-height:48px}.inspector.collapsed{height:auto}.panel-collapsed .render-stage{bottom:115px}}
